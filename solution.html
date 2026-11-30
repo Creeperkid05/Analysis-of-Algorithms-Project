@@ -45,28 +45,11 @@
             <img src="assets/maincode.jpg" alt="Main Pseudocode" width="600" /> 
         </div>
 
+        <div class="blue-divider" aria-hidden="true"></div>
+        
         <div class="panel">
             <h2>Graph Pseudocode</h2>
-            <pre class="pseudocode"><code>ALGORITHM BuildGraph(locations)
-                n &lt;- LENGTH(locations)
-                distMatrix &lt;- Create2DArray(n, n)
-            
-                FOR i &lt;- 0 TO n - 1 DO
-                    FOR j &lt;- 0 TO n - 1 DO
-                        IF i = j THEN
-                            distMatrix[i][j] &lt;- 0.0
-                        ELSE
-                            distMatrix[i][j] &lt;- HaversineDistance(locations[i], locations[j])
-                        END IF
-                    END FOR
-                END FOR
-            
-                RETURN Graph(locations, distMatrix)
-            END ALGORITHM
-            
-            FUNCTION GetDistance(graph, fromStop, toStop)
-                RETURN graph.distMatrix[fromStop][toStop]
-            END FUNCTION</code></pre>
+            <img src="assets/graphcode.jpg" alt="Graph Pseudocode" width="600" /> 
         </div>
     </main>
 
