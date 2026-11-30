@@ -164,4 +164,12 @@ footer p {
     .hero h2 {
         font-size: 1.8rem;
     }
+
+    .blue-divider {
+  width: 100%;
+  height: 6px;
+  background-color: #1d5fa7;
+  border-radius: 3px;
+  margin: 32px 0;
+}
 }
