@@ -38,19 +38,11 @@
             </ul>
         </div>
 
+        <div class="blue-divider" aria-hidden="true"></div>
+        
         <div class="panel">
             <h2>Main Driver Pseudocode</h2>
-            <pre>ALGORITHM MainBenchmark()
-    READ algorithmChoice, sizeChoice
-    n &lt;- MapSize(sizeChoice)
-    locations &lt;- FirstN(LoadCSV("amazon_delivery.csv"), n)
-    graph &lt;- Graph(locations, CreateDistanceMatrix(locations))
-
-    startTime &lt;- CurrentTimeNano()
-    route &lt;- RunSelectedAlgorithm(algorithmChoice, graph)
-    elapsedMs &lt;- (CurrentTimeNano() - startTime) / 1,000,000
-    PRINT elapsedMs
-END ALGORITHM</pre>
+            <img src="assets/maincode.jpg" alt="Main Pseudocode" width="600" /> 
         </div>
     </main>
 
